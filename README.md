@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="./.github/readme-assets/playground.gif" alt="Age of Kings" width="100%" />
-</p>
+![A total eclipse over a fortress as arrows fly and a crown shard glows](.github/readme-assets/hero.svg)
 
 <h1 align="center">AGE OF KINGS — <i>The Endless Eclipse</i></h1>
 
